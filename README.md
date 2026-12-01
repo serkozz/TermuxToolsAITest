@@ -82,3 +82,6 @@ dotnet run -- random hex --bytes 16
 | **Input Tokens (входные)** | ~32,000 |
 | **Output Tokens (выходные)** | ~4,500 |
 | **Всего токенов (Total)** | ~36,500 |
+
+
+15 рублей у провайдера RouterAI по курсу на 01.12.2026
